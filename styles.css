@@ -1,6 +1,6 @@
 body {
   font-family: 'Segoe UI', sans-serif;
-  background: linear-gradient(to right, #ffafbd, #ffc3a0);
+  background: linear-gradient(to right, #afdaff, #a0dfff);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -29,7 +29,7 @@ button {
   padding: 10px 20px;
   border: none;
   border-radius: 8px;
-  background-color: #e74c3c;
+  background-color: #3c3ce7;
   color: white;
   cursor: pointer;
 }
