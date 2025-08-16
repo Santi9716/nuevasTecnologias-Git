@@ -1,6 +1,6 @@
 body {
   font-family: 'Segoe UI', sans-serif;
-  background: linear-gradient(to right, #afdaff, #a0dfff);
+  background: linear-gradient(to right, #93c1e9, #a0dfff);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -35,7 +35,7 @@ button {
 }
 
 button:hover {
-  background-color: #c0392b;
+  background-color: #2bc02d;
 }
 
 #pokemonResult img {
